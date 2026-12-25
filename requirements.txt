@@ -1,0 +1,5 @@
+# La aplicacion usa SOLO la libreria estandar de Python (Tkinter + SQLite).
+# No hay nada que instalar para ejecutarla.
+# PyInstaller solo se usa una vez, para compilar el .exe,
+# y build_exe.py lo instala automaticamente si falta.
+# pyinstaller
